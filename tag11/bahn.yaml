@@ -1,0 +1,29 @@
+services:
+  kasse:
+    image: seilbahn/kasse:1.4
+    ports:
+      - "8080:8080"
+    environment:
+      DATENBANK: postgres
+      ZEITZONE: Europe/Berlin
+      SPRACHE: de
+    restart: unless-stopped
+  anzeige:
+    image: seilbahn/anzeige:2.1
+    ports:
+      - "8081:8081"
+    environment:
+      KASSE_URL: http://kasse:8080
+      ZEITZONE: Europe/Berlin
+      SPRACHE: de
+    restart: unless-stopped
+  postgres:
+    image: postgres:18
+    environment:
+      POSTGRES_DB: seilbahn
+      POSTGRES_USER: kasse
+    volumes:
+      - daten:/var/lib/postgresql
+    restart: unless-stopped
+volumes:
+  daten:

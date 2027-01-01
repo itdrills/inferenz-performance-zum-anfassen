@@ -1,0 +1,8 @@
+{
+  "model": "qwen3-0.6b",
+  "messages": [
+    {"role": "user", "content": "Tell me a long story about a cable car in the mountains."}
+  ],
+  "max_tokens": 256,
+  "temperature": 0
+}

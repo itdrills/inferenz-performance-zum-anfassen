@@ -1,0 +1,9 @@
+{
+  "model": "qwen3-0.6b",
+  "messages": [
+    {"role": "user", "content": "Zähle von eins bis zehn."}
+  ],
+  "max_tokens": 40,
+  "temperature": 0,
+  "stream": true
+}

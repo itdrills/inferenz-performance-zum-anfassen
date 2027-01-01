@@ -1,0 +1,22 @@
+spec:
+  backend:
+    kind: openai_http
+    target: http://172.16.0.233:8080
+    model: qwen3-0.6b
+    request_format: /v1/chat/completions
+  tokenizer:
+    kind: huggingface_auto
+    model: Qwen/Qwen3-0.6B
+  profile:
+    kind: concurrent
+    streams: 4
+  data:
+    - kind: synthetic_text
+      prompt_tokens: 512
+      output_tokens: 32
+  constraints:
+    - kind: max_requests
+      count: 24
+  seed:
+    kind: static
+    value: 43

@@ -1,0 +1,10 @@
+{
+  "model": "qwen3-0.6b",
+  "stream": true,
+  "max_tokens": 700,
+  "ignore_eos": true,
+  "temperature": 0,
+  "messages": [
+    {"role": "user", "content": "Erzähle eine lange Geschichte über eine Seilbahn."}
+  ]
+}

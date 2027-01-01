@@ -1,0 +1,11 @@
+{
+  "preis_je_stunde": 0.10,
+  "kapazitaet_je_s": 0.25,
+  "anteil_im_ziel": 0.86,
+  "tokens_lesen": 128,
+  "tokens_schreiben": 64,
+  "anfragen_je_stunde": [
+    20, 10, 10, 10, 20, 60, 200, 450, 700, 820, 800, 650,
+    500, 620, 720, 700, 560, 380, 220, 140, 100, 70, 50, 30
+  ]
+}

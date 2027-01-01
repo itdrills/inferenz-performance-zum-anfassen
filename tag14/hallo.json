@@ -1,0 +1,5 @@
+{
+  "model": "qwen3-0.6b",
+  "max_tokens": 20,
+  "messages": [{"role": "user", "content": "Was ist eine Seilbahn?"}]
+}

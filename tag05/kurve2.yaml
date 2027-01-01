@@ -1,0 +1,27 @@
+spec:
+  backend:
+    kind: openai_http
+    target: http://172.16.0.233:8080
+    model: qwen3-0.6b
+    request_format: /v1/chat/completions
+  tokenizer:
+    kind: huggingface_auto
+    model: Qwen/Qwen3-0.6B
+  profile:
+    kind: poisson
+    rate: [0.2, 0.25, 0.3, 0.35, 0.4, 0.5]
+  data:
+    - kind: synthetic_text
+      prompt_tokens: 128
+      output_tokens: 64
+  constraints:
+    - kind: max_requests
+      count: 48
+  metrics:
+    kind: generative
+    slo:
+      ttft_ms: 3000
+      e2el_ms: 10000
+  seed:
+    kind: static
+    value: 44
